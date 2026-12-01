@@ -1,6 +1,27 @@
 {
   "posts": [
     {
+      "slug": "power-bi-copilot-changes-december-2026",
+      "title": "Power BI Copilot changes on 8 December: what goes, what stays, what to check",
+      "date": "2026-12-01",
+      "category": "Power BI",
+      "tags": [
+        "Power BI",
+        "Copilot",
+        "Fabric IQ",
+        "Admin",
+        "AI"
+      ],
+      "excerpt": "On 8 December the standalone Power BI Copilot goes off by default, and the setting that shows Microsoft Copilot goes on. The new one doesn't need capacity. The old one is due to go in January. Copilot inside reports stays. Here's what your users will notice and what to check first.",
+      "readTime": 7,
+      "author": {
+        "name": "Jonathan Pap"
+      },
+      "image": "./assets/img/posts/power-bi-copilot-changes-december-2026.jpg",
+      "source": "drafts",
+      "drafted_with_ai": true
+    },
+    {
       "slug": "how-gold-layer-is-made-with-ai",
       "title": "How Gold Layer is made: one AI in charge, a free one on my PC",
       "date": "2026-11-27",
