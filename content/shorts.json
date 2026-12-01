@@ -2,6 +2,16 @@
   "_comment": "Gold Layer Shorts. One entry per clip; files live in assets/shorts/<file>.mp4 and assets/shorts/posters/<file>.jpg. \"post\" names the slug of the article behind a short, if there is one: the short then appears inside that article. \"summary\" is the text version of the clip. \"youtube\" is the YouTube id; from \"youtubeFrom\" on, the short plays on YouTube (click-to-load) instead of our MP4. \"showFrom\" (optional) hides a short until that time, e.g. while its YouTube upload is scheduled.",
   "shorts": [
     {
+      "id": "copilot-which-one",
+      "file": "copilot-which-one",
+      "title": "Copilot is retiring! Which one?",
+      "topic": "Power BI",
+      "duration": 19,
+      "post": "power-bi-copilot-changes-december-2026",
+      "summary": "Nova: \"Copilot is retiring!\" A whole row of identical bots, each with a different badge, turns round: \"Which one?\" The standalone one and App Copilot wave with their boxes; the one in your report waters a plant. Standalone and App Copilot are due to go in January. Copilot in your reports stays.",
+      "youtube": "HJU0nDwZk2E"
+    },
+    {
       "id": "gold-layer-city",
       "file": "gold-layer-city",
       "title": "Welcome to Gold Layer City: an anime opening made with AI",
