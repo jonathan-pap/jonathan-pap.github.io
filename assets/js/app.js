@@ -336,8 +336,8 @@
       </a></li>`).join("");
   }
 
-  // Every post by year and month, newest first. The latest year is open,
-  // and so is the year of the post being read.
+  // Every post by year and month, newest first; both fold. The latest year and its newest month
+  // are open, and so are the year and month of the post being read.
   function renderArchive(posts, currentSlug) {
     if (!archiveNavEl) return;
     const years = new Map();
@@ -348,19 +348,21 @@
       if (!months.has(p._dt.m)) months.set(p._dt.m, []);
       months.get(p._dt.m).push(p);
     }
-    const currentYear = posts.find((p) => p.slug === currentSlug)?._dt?.y;
+    const current = posts.find((p) => p.slug === currentSlug)?._dt;
 
     archiveNavEl.innerHTML = Array.from(years, ([year, months], i) => {
       const count = Array.from(months.values()).reduce((n, list) => n + list.length, 0);
-      const open = i === 0 || year === currentYear;
+      const open = i === 0 || year === current?.y;
       return `
         <details${open ? " open" : ""}>
           <summary>${year}<span class="side-count">${count}</span></summary>
-          ${Array.from(months, ([m, list]) => `
-            <div class="archive-month">${MONTHS[m]}</div>
-            <ul class="side-list">${list.map((p) => `
-              <li><a href="${escapeHtml(postUrl(p))}"${p.slug === currentSlug ? ' aria-current="page"' : ""}>${escapeHtml(p.title || "Untitled")}</a></li>`).join("")}
-            </ul>`).join("")}
+          ${Array.from(months, ([m, list], j) => `
+            <details class="archive-month"${(i === 0 && j === 0) || (year === current?.y && m === current?.m) ? " open" : ""}>
+              <summary>${MONTHS[m]}<span class="side-count">${list.length}</span></summary>
+              <ul class="side-list">${list.map((p) => `
+                <li><a href="${escapeHtml(postUrl(p))}"${p.slug === currentSlug ? ' aria-current="page"' : ""}>${escapeHtml(p.title || "Untitled")}</a></li>`).join("")}
+              </ul>
+            </details>`).join("")}
         </details>`;
     }).join("");
   }
