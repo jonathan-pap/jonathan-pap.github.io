@@ -1,6 +1,27 @@
 {
   "posts": [
     {
+      "slug": "dax-queries-for-fabric-apps",
+      "title": "DAX queries for Fabric apps: start with the query behind each Power BI visual",
+      "date": "2026-12-05",
+      "category": "Fabric",
+      "tags": [
+        "DAX",
+        "DAX queries",
+        "Fabric apps",
+        "Power BI",
+        "AI"
+      ],
+      "excerpt": "Every Power BI visual already runs a DAX query. I recorded the ones Power BI Desktop sends for 17 pages of visuals, then wrote the version a Fabric app needs: a card, a table with a total, a top 5, a line by month, a slicer list. Then the advanced part: filters from slicers, paging, blanks, and what comes back in the app.",
+      "readTime": 16,
+      "author": {
+        "name": "Jonathan Pap"
+      },
+      "image": "./assets/img/posts/dax-queries-for-fabric-apps.jpg",
+      "source": "drafts",
+      "drafted_with_ai": true
+    },
+    {
       "slug": "power-bi-copilot-changes-december-2026",
       "title": "Power BI Copilot changes on 8 December: what goes, what stays, what to check",
       "date": "2026-12-01",
