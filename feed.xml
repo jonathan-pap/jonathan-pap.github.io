@@ -4,11 +4,20 @@
   <subtitle>Notes on DAX, Power BI, Fabric and AI: standards, patterns, and the reasoning behind them.</subtitle>
   <link href="https://goldlayerdata.com/feed.xml" rel="self" />
   <link href="https://goldlayerdata.com/" />
-  <updated>2026-12-05T00:00:00Z</updated>
+  <updated>2026-12-07T00:00:00Z</updated>
   <id>https://goldlayerdata.com/</id>
   <author>
     <name>Jonathan Papworth</name>
   </author>
+
+  <entry>
+    <title>DAX query basics: how a query is put together, one step at a time</title>
+    <link href="https://goldlayerdata.com/post.html?slug=dax-query-basics" />
+    <id>https://goldlayerdata.com/post.html?slug=dax-query-basics</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>A DAX query needs one word: EVALUATE. This lesson starts there and grows one query a step at a time, from a whole table to grouping, filtering, sorting and DEFINE, then uses queries to list, test and safely change the model's measures. It ends with the syntax errors everyone hits and what each message really means. Every query was run on the Contoso model.</summary>
+    <category term="Power BI" />
+  </entry>
 
   <entry>
     <title>DAX queries for Fabric apps: start with the query behind each Power BI visual</title>

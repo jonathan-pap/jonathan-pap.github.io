@@ -1,6 +1,26 @@
 {
   "posts": [
     {
+      "slug": "dax-query-basics",
+      "title": "DAX query basics: how a query is put together, one step at a time",
+      "date": "2026-12-07",
+      "category": "Power BI",
+      "tags": [
+        "DAX",
+        "DAX queries",
+        "Power BI",
+        "basics"
+      ],
+      "excerpt": "A DAX query needs one word: EVALUATE. This lesson starts there and grows one query a step at a time, from a whole table to grouping, filtering, sorting and DEFINE, then uses queries to list, test and safely change the model's measures. It ends with the syntax errors everyone hits and what each message really means. Every query was run on the Contoso model.",
+      "readTime": 14,
+      "author": {
+        "name": "Jonathan Pap"
+      },
+      "image": "./assets/img/posts/dax-query-basics.jpg",
+      "source": "drafts",
+      "drafted_with_ai": true
+    },
+    {
       "slug": "dax-queries-for-fabric-apps",
       "title": "DAX queries for Fabric apps: start with the query behind each Power BI visual",
       "date": "2026-12-05",
