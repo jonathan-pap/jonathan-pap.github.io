@@ -4,7 +4,7 @@ You've been writing DAX queries for years without typing one. Every visual on a 
 
 In a Fabric app there's no visual to do that. Each card, chart and table gets its data from a query that you (or an AI agent) write. So the quickest way in is to look at what Power BI sends, and then write the app's version.
 
-I opened the visuals example from our examples repo in Power BI Desktop, recorded the queries it sent while drawing 17 pages of visuals, and wrote and ran app versions of the common ones against the same Contoso model. All numbers below come from those runs.
+I opened the [visuals example](https://github.com/goldlayerdata/gold-layer-examples/tree/main/examples/visuals) from our examples repo in Power BI Desktop, recorded the queries it sent while drawing 17 pages of visuals, and wrote and ran app versions of the common ones against the same Contoso model. All numbers below come from those runs.
 
 ## What Power BI sends for a table
 
@@ -383,4 +383,4 @@ Which visual's query surprised you the most?
 - [Data point limits and strategies by visual type](https://learn.microsoft.com/power-bi/visuals/power-bi-data-points)
 - [Row-level security (RLS) with Power BI](https://learn.microsoft.com/fabric/security/service-admin-row-level-security)
 - The semantic model connector and templates that ship with Rayfin 2.0
-- Queries recorded from Power BI Desktop on 4 December 2026, on the visuals example in [gold-layer-examples](https://github.com/goldlayerdata/gold-layer-examples)
+- Queries recorded from Power BI Desktop on 4 December 2026, on the [visuals example](https://github.com/goldlayerdata/gold-layer-examples/tree/main/examples/visuals) in gold-layer-examples
