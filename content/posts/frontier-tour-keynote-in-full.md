@@ -106,12 +106,6 @@ Microsoft's answer is observability at every layer:
 
 Moving fast with visibility and control is how you scale; that was the message. Trust built in from the start, not added afterwards.
 
-## Then the demo
-
-The keynote moved into a demo built around a fictional pharmaceutical company, Caldova. New research is driving up prescriptions for one of its medicines, it looks like a lasting shift rather than a seasonal spike, and its own factories are already at capacity. The operations team has to find and ramp up the right contract manufacturers, fast.
-
-The demo started in Copilot: a sourcing manager's daily brief, which Copilot runs for her every morning, flags the demand spike. The plan was to follow the problem through Copilot, Microsoft IQ and Agent 365. The transcript ends as the demo begins, so this post does too.
-
 ## What I'm taking from it
 
 Three things, for anyone, not only people in tech:
