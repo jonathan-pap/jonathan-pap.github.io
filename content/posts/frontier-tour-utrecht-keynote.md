@@ -39,9 +39,9 @@ The new Copilot has three modes, announced in September and shown again here:
 
 - **Home**: chat and Cowork in one place, from a quick question to handing off a whole task
 - **Code**: describe an app, tracker, dashboard or workflow in plain language, and Copilot builds it. It can run in your tenant on Copilot Managed Runtime (preview)
-- **Autopilot**: an agent that keeps working on a job after you close the window (private preview)
+- **Autopilot**: an agent that keeps working on a job, even while you sleep, and keeps you in control
 
-Home and Code are rolling out through Microsoft's Frontier program. "You don't need to be a developer to get started" was the message for Code.
+Since Ignite (17 November 2026), Home is generally available, Code is in Microsoft's Frontier program with general availability announced for the coming weeks, and Autopilot is rolling out to Frontier customers. "You don't need to be a developer to get started" was the message for Code.
 
 For Power BI teams this is the same question Fabric apps raise: when anyone can generate a dashboard, who checks the numbers? The tool builds it; someone still owns it. The semantic model underneath is what keeps a generated dashboard and your reports telling the same story.
 
@@ -67,7 +67,7 @@ The keynote's framing was a good one: you let a repair person into your house be
 
 - [Introducing the new Microsoft IQ](https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent/) (Microsoft, November 2026)
 - [What is Fabric IQ?](https://learn.microsoft.com/fabric/iq/overview) and [Generate an ontology from a semantic model](https://learn.microsoft.com/fabric/iq/ontology/how-to-generate-from-semantic-models) (Microsoft Learn)
-- [Introducing the new Copilot with Home, Code and Autopilot](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/) (Microsoft, September 2026)
+- [Introducing the new Copilot with Home, Code and Autopilot](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/) (Microsoft, September 2026) and [Copilot at Microsoft Ignite](https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/) (November 2026)
 - [Microsoft Agent 365 now generally available](https://www.microsoft.com/en-us/security/blog/2026/05/01/microsoft-agent-365-now-generally-available-expands-capabilities-and-integrations/) (Microsoft, May 2026)
 - [Manage agents in Microsoft Foundry](https://learn.microsoft.com/azure/foundry/control-plane/how-to-manage-agents) (Microsoft Learn)
 - [Security for the agentic era, powered by Microsoft Perception](https://www.microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception/) (Microsoft, November 2026)

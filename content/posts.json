@@ -14,11 +14,33 @@
         "Power BI"
       ],
       "excerpt": "The keynote's line that matters most for us: AI is only as smart as what it knows about your business. In Fabric, that knowledge can come straight from your Power BI semantic model, with your measures carried over as metrics. Here are the takeaways, with what's GA and what's still preview.",
-      "readTime": 5,
+      "readTime": 6,
       "author": {
         "name": "Jonathan Pap"
       },
       "image": "./assets/img/posts/frontier-tour-utrecht-keynote.jpg",
+      "source": "drafts",
+      "drafted_with_ai": true
+    },
+    {
+      "slug": "frontier-tour-keynote-in-full",
+      "title": "Microsoft's Frontier Tour keynote in six diagrams: ambition, intelligence and trust",
+      "date": "2026-12-10",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Microsoft IQ",
+        "Copilot",
+        "Agent 365",
+        "Fabric IQ",
+        "Leadership"
+      ],
+      "excerpt": "The whole Utrecht keynote in one read: why Microsoft talks about 'frontier transformation', the three ideas it rests on, the products behind each one, and the line that ties it together: models will keep changing, your own knowledge is what compounds. Six diagrams, with what's GA and what's preview.",
+      "readTime": 11,
+      "author": {
+        "name": "Jonathan Pap"
+      },
+      "image": "./assets/img/posts/frontier-tour-keynote-in-full.jpg",
       "source": "drafts",
       "drafted_with_ai": true
     },
