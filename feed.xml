@@ -4,11 +4,29 @@
   <subtitle>Notes on DAX, Power BI, Fabric and AI: standards, patterns, and the reasoning behind them.</subtitle>
   <link href="https://goldlayerdata.com/feed.xml" rel="self" />
   <link href="https://goldlayerdata.com/" />
-  <updated>2026-12-07T00:00:00Z</updated>
+  <updated>2026-12-10T00:00:00Z</updated>
   <id>https://goldlayerdata.com/</id>
   <author>
     <name>Jonathan Papworth</name>
   </author>
+
+  <entry>
+    <title>Microsoft's Frontier Tour in Utrecht: what the keynote means for Power BI developers</title>
+    <link href="https://goldlayerdata.com/post.html?slug=frontier-tour-utrecht-keynote" />
+    <id>https://goldlayerdata.com/post.html?slug=frontier-tour-utrecht-keynote</id>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <summary>The keynote's line that matters most for us: AI is only as smart as what it knows about your business. In Fabric, that knowledge can come straight from your Power BI semantic model, with your measures carried over as metrics. Here are the takeaways, with what's GA and what's still preview.</summary>
+    <category term="AI" />
+  </entry>
+
+  <entry>
+    <title>Microsoft's AI Skills Navigator: what's in it for Power BI developers</title>
+    <link href="https://goldlayerdata.com/post.html?slug=ai-skills-navigator-for-power-bi-developers" />
+    <id>https://goldlayerdata.com/post.html?slug=ai-skills-navigator-for-power-bi-developers</id>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <summary>AI Skills Navigator is Microsoft's free AI learning site: playlists, AI-coached sessions and free labs. Its Data Professional tab is mostly Fabric, there's no Power BI exam track, and your progress doesn't carry over to Microsoft Learn. Here's what it is, what's worth your time, and how it differs from Learn.</summary>
+    <category term="Skills" />
+  </entry>
 
   <entry>
     <title>DAX query basics: how a query is put together, one step at a time</title>

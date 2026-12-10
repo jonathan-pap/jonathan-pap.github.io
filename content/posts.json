@@ -1,6 +1,49 @@
 {
   "posts": [
     {
+      "slug": "frontier-tour-utrecht-keynote",
+      "title": "Microsoft's Frontier Tour in Utrecht: what the keynote means for Power BI developers",
+      "date": "2026-12-10",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Fabric IQ",
+        "Microsoft IQ",
+        "Copilot",
+        "Agent 365",
+        "Power BI"
+      ],
+      "excerpt": "The keynote's line that matters most for us: AI is only as smart as what it knows about your business. In Fabric, that knowledge can come straight from your Power BI semantic model, with your measures carried over as metrics. Here are the takeaways, with what's GA and what's still preview.",
+      "readTime": 5,
+      "author": {
+        "name": "Jonathan Pap"
+      },
+      "image": "./assets/img/posts/frontier-tour-utrecht-keynote.jpg",
+      "source": "drafts",
+      "drafted_with_ai": true
+    },
+    {
+      "slug": "ai-skills-navigator-for-power-bi-developers",
+      "title": "Microsoft's AI Skills Navigator: what's in it for Power BI developers",
+      "date": "2026-12-10",
+      "category": "Skills",
+      "tags": [
+        "AI",
+        "Learning",
+        "Fabric",
+        "Power BI",
+        "Copilot"
+      ],
+      "excerpt": "AI Skills Navigator is Microsoft's free AI learning site: playlists, AI-coached sessions and free labs. Its Data Professional tab is mostly Fabric, there's no Power BI exam track, and your progress doesn't carry over to Microsoft Learn. Here's what it is, what's worth your time, and how it differs from Learn.",
+      "readTime": 4,
+      "author": {
+        "name": "Jonathan Pap"
+      },
+      "image": "./assets/img/posts/ai-skills-navigator-for-power-bi-developers.jpg",
+      "source": "drafts",
+      "drafted_with_ai": true
+    },
+    {
       "slug": "dax-query-basics",
       "title": "DAX query basics: how a query is put together, one step at a time",
       "date": "2026-12-07",
