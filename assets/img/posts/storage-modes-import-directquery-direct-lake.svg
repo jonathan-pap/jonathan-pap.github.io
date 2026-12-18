@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Import, DirectQuery or Direct Lake: where the data lives in each storage mode, and the mixes in between">
+  <defs>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#FFFFFF" fill-opacity=".055"/></pattern>
+    <radialGradient id="glow" cx=".82" cy=".18" r=".6"><stop offset="0" stop-color="#5B8BF0" stop-opacity=".30"/><stop offset="1" stop-color="#5B8BF0" stop-opacity="0"/></radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE785"/><stop offset="1" stop-color="#EDB40C"/></linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="#0A1328"/>
+  <rect width="1200" height="630" fill="url(#dots)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+    <!-- left: title -->
+  <g font-family="Figtree, 'Segoe UI', system-ui, sans-serif">
+    <text x="72" y="140" font-family="'IBM Plex Mono', Consolas, monospace" font-size="20" letter-spacing="4" fill="#F2C811">POWER BI · FABRIC · STORAGE MODES</text>
+    <text x="72" y="224" font-size="64" font-weight="800" fill="#E8ECF5" letter-spacing="-1.5">Import,</text>
+    <text x="72" y="294" font-size="64" font-weight="800" fill="#E8ECF5" letter-spacing="-1.5">DirectQuery or</text>
+    <text x="72" y="364" font-size="64" font-weight="800" fill="url(#gold)" letter-spacing="-1.5">Direct Lake?</text>
+    <text x="72" y="420" font-size="26" fill="#A3AEC8">What each mode does, and where Learn,</text>
+    <text x="72" y="454" font-size="26" fill="#A3AEC8">SQLBI and Chris Webb differ.</text>
+  </g>
+
+  <!-- left bottom: brand -->
+  <g transform="translate(72 520)">
+    <g transform="scale(1.6)">
+      <path d="M3 16.6 12 21.2 21 16.6" fill="none" stroke="#2A4A8C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M3 12.1 12 16.7 21 12.1" fill="none" stroke="#4069C4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M12 3 21 7.6 12 12.2 3 7.6Z" fill="url(#gold)" stroke="url(#gold)" stroke-width="1.2" stroke-linejoin="round"/>
+    </g>
+    <text x="52" y="27" font-family="Figtree, 'Segoe UI', system-ui, sans-serif" font-size="24" font-weight="700" fill="#E8ECF5">Gold Layer</text>
+  </g>
+
+  <!-- right: the three modes -->
+  <g transform="translate(690 96)">
+    <g transform="translate(0 0)">
+      <rect width="440" height="112" rx="16" fill="#10204A" stroke="#FFFFFF" stroke-opacity=".10"/>
+      <rect x="0" y="0" width="8" height="112" rx="4" fill="url(#gold)"/>
+      <text x="32" y="44" font-family="Figtree, 'Segoe UI', system-ui, sans-serif" font-size="30" font-weight="800" fill="#FFE785">Import</text>
+      <text x="32" y="76" font-family="'IBM Plex Mono', Consolas, monospace" font-size="17" fill="#E8ECF5">copy in the model</text>
+      <text x="32" y="98" font-family="'IBM Plex Mono', Consolas, monospace" font-size="17" fill="#A3AEC8">refresh reloads it</text>
+    </g>
+    <g transform="translate(0 136)">
+      <rect width="440" height="112" rx="16" fill="#10204A" stroke="#FFFFFF" stroke-opacity=".10"/>
+      <rect x="0" y="0" width="8" height="112" rx="4" fill="#4069C4"/>
+      <text x="32" y="44" font-family="Figtree, 'Segoe UI', system-ui, sans-serif" font-size="30" font-weight="800" fill="#E8ECF5">DirectQuery</text>
+      <text x="32" y="76" font-family="'IBM Plex Mono', Consolas, monospace" font-size="17" fill="#E8ECF5">data stays in the source</text>
+      <text x="32" y="98" font-family="'IBM Plex Mono', Consolas, monospace" font-size="17" fill="#A3AEC8">every visual asks it</text>
+    </g>
+    <g transform="translate(0 272)">
+      <rect width="440" height="112" rx="16" fill="#10204A" stroke="#FFFFFF" stroke-opacity=".10"/>
+      <rect x="0" y="0" width="8" height="112" rx="4" fill="#5BC0DE"/>
+      <text x="32" y="44" font-family="Figtree, 'Segoe UI', system-ui, sans-serif" font-size="30" font-weight="800" fill="#E8ECF5">Direct Lake</text>
+      <text x="32" y="76" font-family="'IBM Plex Mono', Consolas, monospace" font-size="17" fill="#E8ECF5">Delta tables in OneLake</text>
+      <text x="32" y="98" font-family="'IBM Plex Mono', Consolas, monospace" font-size="17" fill="#A3AEC8">framing, columns on demand</text>
+    </g>
+    <text x="0" y="424" font-family="'IBM Plex Mono', Consolas, monospace" font-size="15" fill="#A3AEC8">+ composite models: mix them in one model</text>
+  </g>
+</svg>

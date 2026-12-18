@@ -1,8 +1,10 @@
 # Microsoft's AI Skills Navigator: what's in it for Power BI developers
 
-If you've opened Microsoft Learn lately, you may have been pointed at **AI Skills Navigator**. It's Microsoft's own AI learning site, and it got a round of new features at Ignite in November 2026. The short version for Power BI developers: a good free tour of Fabric, Copilot and agents, but not where you prepare for a Power BI exam.
+If you've opened Microsoft Learn lately, you may have been pointed at **AI Skills Navigator**. It's Microsoft's own AI learning site, and it got a round of new features at Ignite in November 2026. The short version for Power BI developers: a good free tour of Fabric, Copilot and agents, and the place for the new PL-300 practice test. For the rest of your exam prep, stay on Microsoft Learn.
 
-This is what the site and Microsoft's announcements say as of 10 December 2026. Some features are in preview.
+This is what the site and Microsoft's announcements say as of 12 December 2026. Some features are in preview.
+
+*Corrected on 12 December 2026: an earlier version said this site isn't for Power BI exam prep. The new PL-300, DP-600 and DP-700 practice tests are here.*
 
 ## What it is
 
@@ -35,7 +37,7 @@ Pick the **Data Professional** tab. It's mostly Fabric:
 | Secure and Govern Fabric Data with Microsoft Purview | Purview for Fabric |
 | Build and Deploy Apps with Microsoft Fabric | Fabric apps |
 
-What's missing, at least in the signed-out view: a PL-300 or DP-600 track. Most items in these playlists are Microsoft Learn modules you could open yourself. The extras are the AI-coached sessions, the order the playlist puts them in, and a few event videos.
+What's missing, at least in the signed-out view: a PL-300 or DP-600 playlist on this tab. The [practice tests for those exams](https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications) are on the site, though. They're free, you need to sign in, and Microsoft says the older versions on Learn are no longer updated. Most items in these playlists are Microsoft Learn modules you could open yourself. The extras are the AI-coached sessions, the order the playlist puts them in, and a few event videos.
 
 ## How it differs from Microsoft Learn
 
@@ -47,7 +49,8 @@ What's missing, at least in the signed-out view: a PL-300 or DP-600 track. Most 
 
 - **Yes, as a free, ordered tour of Fabric, Copilot and agents.** The semantic models playlist is a sensible two-hour start for a Power BI developer who hasn't touched Fabric yet.
 - **Yes, for the free labs**, where a topic has one.
-- **No, for Power BI exam prep.** Stay on Microsoft Learn for that, because that's where your progress and certifications live.
+- **Yes, for the PL-300, DP-600 and DP-700 practice tests.** The new versions are here.
+- **No, for the rest of your exam prep.** The study material, your progress and the exam booking are on Microsoft Learn.
 
 ## How to start
 
@@ -61,4 +64,5 @@ What's missing, at least in the signed-out view: a PL-300 or DP-600 track. Most 
 - [What's new in AI Skills Navigator, October 2026](https://techcommunity.microsoft.com/blog/skills-hub-blog/what%e2%80%99s-new-in-ai-skills-navigator-october-2026/4565287)
 - [AI Skills Navigator relaunch at Ignite 2025](https://techcommunity.microsoft.com/blog/skills-hub-blog/-/4292264)
 - [AI Skills Navigator FAQ](https://aiskillsnavigator.microsoft.com/en-us/faq) and home page, read 10 December 2026
+- [Practice Assessments for Microsoft Certifications](https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications) (Microsoft Learn), read 12 December 2026
 - [Learning Agent and AI Skills Navigator](https://support.microsoft.com/en-us/viva/learning/learning-agent-ai-skills-navigator) (Microsoft Support)

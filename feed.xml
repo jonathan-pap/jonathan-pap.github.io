@@ -4,11 +4,20 @@
   <subtitle>Notes on DAX, Power BI, Fabric and AI: standards, patterns, and the reasoning behind them.</subtitle>
   <link href="https://goldlayerdata.com/feed.xml" rel="self" />
   <link href="https://goldlayerdata.com/" />
-  <updated>2026-12-10T00:00:00Z</updated>
+  <updated>2026-12-16T00:00:00Z</updated>
   <id>https://goldlayerdata.com/</id>
   <author>
     <name>Jonathan Papworth</name>
   </author>
+
+  <entry>
+    <title>Import, DirectQuery or Direct Lake? The storage mode debate (December 2026)</title>
+    <link href="https://goldlayerdata.com/post.html?slug=storage-modes-import-directquery-direct-lake" />
+    <id>https://goldlayerdata.com/post.html?slug=storage-modes-import-directquery-direct-lake</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>Microsoft Learn says use Import by default. SQLBI agrees. Chris Webb says new Fabric projects should at least consider Direct Lake, and that some very large Fabric projects should now start with DirectQuery fact tables. What each storage mode does, where the experts differ, and how the mixes work.</summary>
+    <category term="Power BI" />
+  </entry>
 
   <entry>
     <title>Microsoft's Frontier Tour in Utrecht: what the keynote means for Power BI developers</title>
@@ -33,7 +42,7 @@
     <link href="https://goldlayerdata.com/post.html?slug=ai-skills-navigator-for-power-bi-developers" />
     <id>https://goldlayerdata.com/post.html?slug=ai-skills-navigator-for-power-bi-developers</id>
     <updated>2026-12-10T00:00:00Z</updated>
-    <summary>AI Skills Navigator is Microsoft's free AI learning site: playlists, AI-coached sessions and free labs. Its Data Professional tab is mostly Fabric, there's no Power BI exam track, and your progress doesn't carry over to Microsoft Learn. Here's what it is, what's worth your time, and how it differs from Learn.</summary>
+    <summary>AI Skills Navigator is Microsoft's free AI learning site: playlists, AI-coached sessions and free labs. Its Data Professional tab is mostly Fabric, it has the new free practice tests for PL-300 and DP-600, and your progress doesn't carry over to Microsoft Learn. Here's what it is, what's worth your time, and how it differs from Learn.</summary>
     <category term="Skills" />
   </entry>
 

@@ -1,6 +1,27 @@
 {
   "posts": [
     {
+      "slug": "storage-modes-import-directquery-direct-lake",
+      "title": "Import, DirectQuery or Direct Lake? The storage mode debate (December 2026)",
+      "date": "2026-12-16",
+      "category": "Power BI",
+      "tags": [
+        "Power BI",
+        "Fabric",
+        "Direct Lake",
+        "DirectQuery",
+        "Semantic model"
+      ],
+      "excerpt": "Microsoft Learn says use Import by default. SQLBI agrees. Chris Webb says new Fabric projects should at least consider Direct Lake, and that some very large Fabric projects should now start with DirectQuery fact tables. What each storage mode does, where the experts differ, and how the mixes work.",
+      "readTime": 17,
+      "author": {
+        "name": "Jonathan Pap"
+      },
+      "image": "./assets/img/posts/storage-modes-import-directquery-direct-lake.svg",
+      "source": "drafts",
+      "drafted_with_ai": true
+    },
+    {
       "slug": "frontier-tour-utrecht-keynote",
       "title": "Microsoft's Frontier Tour in Utrecht: what the keynote means for Power BI developers",
       "date": "2026-12-10",
@@ -56,8 +77,8 @@
         "Power BI",
         "Copilot"
       ],
-      "excerpt": "AI Skills Navigator is Microsoft's free AI learning site: playlists, AI-coached sessions and free labs. Its Data Professional tab is mostly Fabric, there's no Power BI exam track, and your progress doesn't carry over to Microsoft Learn. Here's what it is, what's worth your time, and how it differs from Learn.",
-      "readTime": 4,
+      "excerpt": "AI Skills Navigator is Microsoft's free AI learning site: playlists, AI-coached sessions and free labs. Its Data Professional tab is mostly Fabric, it has the new free practice tests for PL-300 and DP-600, and your progress doesn't carry over to Microsoft Learn. Here's what it is, what's worth your time, and how it differs from Learn.",
+      "readTime": 5,
       "author": {
         "name": "Jonathan Pap"
       },
