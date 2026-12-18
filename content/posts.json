@@ -22,6 +22,27 @@
       "drafted_with_ai": true
     },
     {
+      "slug": "ai-skills-navigator-what-it-can-do",
+      "title": "What Microsoft's AI Skills Navigator can do, in six diagrams",
+      "date": "2026-12-12",
+      "category": "Skills",
+      "tags": [
+        "AI",
+        "Learning",
+        "Microsoft Learn",
+        "Copilot",
+        "Certification"
+      ],
+      "excerpt": "An AI that builds your learning playlist, modules you can turn into a podcast, free labs, a practice partner you can talk to, free practice tests for PL-300 and DP-600, and a badge for how you use GitHub Copilot in your normal work. A tour of what AI Skills Navigator can do, what's still in preview, and who gets to see your progress.",
+      "readTime": 8,
+      "author": {
+        "name": "Jonathan Pap"
+      },
+      "image": "./assets/img/posts/ai-skills-navigator-what-it-can-do.jpg",
+      "source": "drafts",
+      "drafted_with_ai": true
+    },
+    {
       "slug": "frontier-tour-utrecht-keynote",
       "title": "Microsoft's Frontier Tour in Utrecht: what the keynote means for Power BI developers",
       "date": "2026-12-10",
