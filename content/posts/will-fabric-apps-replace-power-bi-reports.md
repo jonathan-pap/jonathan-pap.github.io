@@ -2,7 +2,7 @@
 
 *As of 21 December 2026. Fabric apps are new and moving fast. The change log at the end lists every update to this page.*
 
-Open Power BI Desktop today and the start page has a tile next to Blank report: **Report app**. Read Microsoft's page on Fabric apps and "Internal tools and dashboards" (in Microsoft's words, authenticated admin interfaces) and "Data exploration and visualization" are among the things they're ideal for.
+Turn on the "Power BI Desktop for Apps" preview in Power BI Desktop and the start page gets a tile next to Blank report: **Report app**. It opens a separate app that needs a GitHub Copilot licence. Read Microsoft's page on Fabric apps and "Internal tools and dashboards" (in Microsoft's words, authenticated admin interfaces) and "Data exploration and visualization" are among the things they're ideal for.
 
 No wonder people ask whether Power BI reports are on their way out.
 
@@ -17,7 +17,7 @@ The most careful answer I've read comes from Ventagium, a data consultancy that 
 
 - **Dave Langer:** dashboards aren't going away, but "Do we still need traditional BI reports for every analytical requirement?" He suspects the answer will increasingly be no, because AI assistants can answer questions directly. The semantic model is what they need.
 
-Nobody says Power BI is dead. They all put the semantic model in the middle.
+Nobody says Power BI is dead, and none of them sees the semantic model going away.
 
 ## What a Fabric app is, in plain words
 
@@ -140,4 +140,4 @@ If you want to try an app, the gentlest start for a Power BI developer is the qu
 
 ## Change log
 
-- 21 December 2026: first version, independently fact-checked against every linked source the same day. Same day: Dave Langer's view added (quotes checked on his pages).
+- 21 December 2026: first version, independently fact-checked against every linked source the same day. Same day: Dave Langer's view added (quotes checked on his pages), the Report app tile noted as needing the Desktop for Apps preview, and the summary lines worded closer to the sources (from the LinkedIn post's fact-check).

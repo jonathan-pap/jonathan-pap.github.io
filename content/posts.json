@@ -12,7 +12,7 @@
         "Semantic model",
         "AI"
       ],
-      "excerpt": "Power BI Desktop now has a Report app button next to Blank report, and Microsoft lists \"internal tools and dashboards\" among the things Fabric apps are good for. So is Power BI dead? Ventagium, SQLBI, Chris Webb, Guy in a Cube and Dave Langer all say no. Dave Langer adds a twist: the bigger change may be AI asking the questions, with no report at all. Either way, the semantic model is what lasts.",
+      "excerpt": "Power BI Desktop now has a Report app button next to Blank report (with the preview setting on), and Microsoft lists \"internal tools and dashboards\" among the things Fabric apps are good for. So is Power BI dead? None of Ventagium, SQLBI, Chris Webb, Guy in a Cube or Dave Langer sees reports going away. Dave Langer adds a twist: the bigger change may be AI asking the questions, with no report at all. Either way, the semantic model is what lasts.",
       "readTime": 14,
       "author": {
         "name": "Jonathan Pap"
