@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Will Fabric apps replace Power BI reports? Reports to analyse, apps to act, one semantic model underneath">
+  <defs>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#FFFFFF" fill-opacity=".055"/></pattern>
+    <radialGradient id="glow" cx=".82" cy=".18" r=".6"><stop offset="0" stop-color="#5B8BF0" stop-opacity=".30"/><stop offset="1" stop-color="#5B8BF0" stop-opacity="0"/></radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE785"/><stop offset="1" stop-color="#EDB40C"/></linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="#0A1328"/>
+  <rect width="1200" height="630" fill="url(#dots)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+      <!-- left: title -->
+  <g font-family="Figtree, 'Segoe UI', system-ui, sans-serif">
+    <text x="72" y="140" font-family="'IBM Plex Mono', Consolas, monospace" font-size="20" letter-spacing="4" fill="#F2C811">POWER BI · FABRIC APPS</text>
+    <text x="72" y="224" font-size="64" font-weight="800" fill="#E8ECF5" letter-spacing="-1.5">Will apps</text>
+    <text x="72" y="294" font-size="64" font-weight="800" fill="#E8ECF5" letter-spacing="-1.5">replace</text>
+    <text x="72" y="364" font-size="64" font-weight="800" fill="url(#gold)" letter-spacing="-1.5">reports?</text>
+    <text x="72" y="420" font-size="26" fill="#A3AEC8">Ventagium, SQLBI, Chris Webb,</text>
+    <text x="72" y="454" font-size="26" fill="#A3AEC8">Guy in a Cube and Dave Langer.</text>
+  </g>
+
+  <!-- left bottom: brand -->
+  <g transform="translate(72 520)">
+    <g transform="scale(1.6)">
+      <path d="M3 16.6 12 21.2 21 16.6" fill="none" stroke="#2A4A8C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M3 12.1 12 16.7 21 12.1" fill="none" stroke="#4069C4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M12 3 21 7.6 12 12.2 3 7.6Z" fill="url(#gold)" stroke="url(#gold)" stroke-width="1.2" stroke-linejoin="round"/>
+    </g>
+    <text x="52" y="27" font-family="Figtree, 'Segoe UI', system-ui, sans-serif" font-size="24" font-weight="700" fill="#E8ECF5">Gold Layer</text>
+  </g>
+
+  <!-- right: report and app on one model -->
+  <g transform="translate(680 120)">
+    <g transform="translate(0 0)">
+      <rect width="205" height="150" rx="16" fill="#10204A" stroke="#FFFFFF" stroke-opacity=".10"/>
+      <rect x="0" y="0" width="205" height="8" rx="4" fill="url(#gold)"/>
+      <text x="22" y="58" font-family="Figtree, 'Segoe UI', system-ui, sans-serif" font-size="30" font-weight="800" fill="#FFE785">Report</text>
+      <text x="22" y="94" font-family="'IBM Plex Mono', Consolas, monospace" font-size="17" fill="#E8ECF5">analyse</text>
+      <text x="22" y="120" font-family="'IBM Plex Mono', Consolas, monospace" font-size="17" fill="#A3AEC8">explore, drill</text>
+    </g>
+    <g transform="translate(235 0)">
+      <rect width="205" height="150" rx="16" fill="#10204A" stroke="#FFFFFF" stroke-opacity=".10"/>
+      <rect x="0" y="0" width="205" height="8" rx="4" fill="#5BC0DE"/>
+      <text x="22" y="58" font-family="Figtree, 'Segoe UI', system-ui, sans-serif" font-size="30" font-weight="800" fill="#E8ECF5">App</text>
+      <text x="22" y="94" font-family="'IBM Plex Mono', Consolas, monospace" font-size="17" fill="#E8ECF5">act</text>
+      <text x="22" y="120" font-family="'IBM Plex Mono', Consolas, monospace" font-size="17" fill="#A3AEC8">approve, fix</text>
+    </g>
+    <path d="M102 160 V196 M337 160 V196" stroke="#A3AEC8" stroke-width="2" stroke-dasharray="4 5"/>
+    <g transform="translate(0 200)">
+      <rect width="440" height="96" rx="16" fill="#0E1A3A" stroke="#F2C811" stroke-opacity=".55"/>
+      <text x="22" y="44" font-family="Figtree, 'Segoe UI', system-ui, sans-serif" font-size="28" font-weight="800" fill="#E8ECF5">One semantic model</text>
+      <text x="22" y="74" font-family="'IBM Plex Mono', Consolas, monospace" font-size="17" fill="#A3AEC8">same measures, same numbers</text>
+    </g>
+  </g>
+</svg>

@@ -1,6 +1,27 @@
 {
   "posts": [
     {
+      "slug": "will-fabric-apps-replace-power-bi-reports",
+      "title": "Will Fabric apps replace Power BI reports? What the experts say (December 2026)",
+      "date": "2026-12-21",
+      "category": "Fabric",
+      "tags": [
+        "Power BI",
+        "Fabric",
+        "Fabric apps",
+        "Semantic model",
+        "AI"
+      ],
+      "excerpt": "Power BI Desktop now has a Report app button next to Blank report, and Microsoft lists \"internal tools and dashboards\" among the things Fabric apps are good for. So is Power BI dead? Ventagium, SQLBI, Chris Webb, Guy in a Cube and Dave Langer all say no. Dave Langer adds a twist: the bigger change may be AI asking the questions, with no report at all. Either way, the semantic model is what lasts.",
+      "readTime": 14,
+      "author": {
+        "name": "Jonathan Pap"
+      },
+      "image": "./assets/img/posts/will-fabric-apps-replace-power-bi-reports.svg",
+      "source": "drafts",
+      "drafted_with_ai": true
+    },
+    {
       "slug": "storage-modes-import-directquery-direct-lake",
       "title": "Import, DirectQuery or Direct Lake? The storage mode debate (December 2026)",
       "date": "2026-12-16",

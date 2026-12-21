@@ -4,11 +4,20 @@
   <subtitle>Notes on DAX, Power BI, Fabric and AI: standards, patterns, and the reasoning behind them.</subtitle>
   <link href="https://goldlayerdata.com/feed.xml" rel="self" />
   <link href="https://goldlayerdata.com/" />
-  <updated>2026-12-16T00:00:00Z</updated>
+  <updated>2026-12-21T00:00:00Z</updated>
   <id>https://goldlayerdata.com/</id>
   <author>
     <name>Jonathan Papworth</name>
   </author>
+
+  <entry>
+    <title>Will Fabric apps replace Power BI reports? What the experts say (December 2026)</title>
+    <link href="https://goldlayerdata.com/post.html?slug=will-fabric-apps-replace-power-bi-reports" />
+    <id>https://goldlayerdata.com/post.html?slug=will-fabric-apps-replace-power-bi-reports</id>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>Power BI Desktop now has a Report app button next to Blank report, and Microsoft lists "internal tools and dashboards" among the things Fabric apps are good for. So is Power BI dead? Ventagium, SQLBI, Chris Webb, Guy in a Cube and Dave Langer all say no. Dave Langer adds a twist: the bigger change may be AI asking the questions, with no report at all. Either way, the semantic model is what lasts.</summary>
+    <category term="Fabric" />
+  </entry>
 
   <entry>
     <title>Import, DirectQuery or Direct Lake? The storage mode debate (December 2026)</title>
