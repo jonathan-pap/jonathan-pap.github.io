@@ -59,7 +59,7 @@ The first real run is this article. Next comes the fact-check stage, then a prev
 
 ## What it taught us about AI
 
-The folders didn't make the AI smarter; they made its mistakes visible. Every useful fix came from a check that wrote its result to a file someone could read.
+The model didn't change; what it reads did. Each step gets only the context it needs, so the output is only as good as the structure we build, and the checks are what show where that structure is wrong. ICM's README makes the same bet: *"Less irrelevant context means better model performance."* We didn't measure that ourselves; what we saw is that our structure had about 40 unclear spots on the first try, and every one of them was found by a check.
 
 ## Who sells what
 
@@ -78,4 +78,4 @@ How Gold Layer is made with AI more generally: [How Gold Layer is made: one AI i
 
 ## Change log
 
-- 22 December 2026: first version.
+- 22 December 2026: first version. Same day: the lesson reworded (the model didn't change, the context it reads did, and the structure decides how good that context is) and the README's line on irrelevant context added.

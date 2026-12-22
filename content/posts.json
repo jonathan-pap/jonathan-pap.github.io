@@ -14,7 +14,7 @@
         "Agents"
       ],
       "excerpt": "Jake Van Clief's Interpretable Context Methodology says a folder structure can do the job of an agent framework for step-by-step work a person checks. I asked Claude to rebuild the Gold Layer workspace that way, then let three fresh agents run it from the files alone. What they caught, and where the idea stops.",
-      "readTime": 7,
+      "readTime": 8,
       "author": {
         "name": "Jonathan Pap"
       },
@@ -27,7 +27,7 @@
       "question": "Can a folder structure, not an agent framework, run Gold Layer's content work?",
       "tools": "Claude Code, the icm-architect skill, small Python scripts",
       "time": "1 day, 3 example runs",
-      "lesson": "The folders didn't make the AI smarter; they made its mistakes visible. Every useful fix came from a check that wrote its result to a file someone could read."
+      "lesson": "The model didn't change; what it reads did. Each step gets only the context it needs, so the output is only as good as the structure we build, and the checks are what show where that structure is wrong."
     },
     {
       "slug": "will-fabric-apps-replace-power-bi-reports",
