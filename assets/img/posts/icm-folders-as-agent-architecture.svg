@@ -10,57 +10,57 @@
   <rect width="1200" height="630" fill="url(#dots)"/>
   <rect width="1200" height="630" fill="url(#glow)"/>
 
-  <!-- left: title -->
+  <!-- everything sits in the centre 840 px (x 180-1020), so the Lab card's 4:3 crop keeps it -->
   <g font-family="Figtree, 'Segoe UI', system-ui, sans-serif">
-    <text x="72" y="140" font-family="'IBM Plex Mono', Consolas, monospace" font-size="20" letter-spacing="4" fill="#5FE3F0">LAB · AI WORKFLOW · ICM</text>
-    <text x="72" y="224" font-size="64" font-weight="800" fill="#E8ECF5" letter-spacing="-1.5">Folders as</text>
-    <text x="72" y="294" font-size="64" font-weight="800" fill="#E8ECF5" letter-spacing="-1.5">agent</text>
-    <text x="72" y="364" font-size="64" font-weight="800" fill="url(#cyan)" letter-spacing="-1.5">architecture</text>
-    <text x="72" y="420" font-size="26" fill="#A3AEC8">Jake Van Clief's ICM, tried on</text>
-    <text x="72" y="454" font-size="26" fill="#A3AEC8">Gold Layer's own pipelines.</text>
+    <text x="200" y="150" font-family="'IBM Plex Mono', Consolas, monospace" font-size="17" letter-spacing="3" fill="#5FE3F0">LAB · AI WORKFLOW · ICM</text>
+    <text x="200" y="222" font-size="52" font-weight="800" fill="#E8ECF5" letter-spacing="-1.2">Folders as</text>
+    <text x="200" y="282" font-size="52" font-weight="800" fill="#E8ECF5" letter-spacing="-1.2">agent</text>
+    <text x="200" y="342" font-size="52" font-weight="800" fill="url(#cyan)" letter-spacing="-1.2">architecture</text>
+    <text x="200" y="394" font-size="21" fill="#A3AEC8">Jake Van Clief's ICM, tried on</text>
+    <text x="200" y="422" font-size="21" fill="#A3AEC8">Gold Layer's own pipelines.</text>
   </g>
 
-  <!-- left bottom: brand -->
-  <g transform="translate(72 520)">
-    <g transform="scale(1.6)">
+  <g transform="translate(200 474)">
+    <g transform="scale(1.4)">
       <path d="M3 16.6 12 21.2 21 16.6" fill="none" stroke="#2A4A8C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="M3 12.1 12 16.7 21 12.1" fill="none" stroke="#4069C4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="M12 3 21 7.6 12 12.2 3 7.6Z" fill="url(#gold)" stroke="url(#gold)" stroke-width="1.2" stroke-linejoin="round"/>
     </g>
-    <text x="52" y="27" font-family="Figtree, 'Segoe UI', system-ui, sans-serif" font-size="24" font-weight="700" fill="#E8ECF5">Gold Layer</text>
+    <text x="46" y="24" font-family="Figtree, 'Segoe UI', system-ui, sans-serif" font-size="21" font-weight="700" fill="#E8ECF5">Gold Layer</text>
   </g>
 
-  <!-- right: stage folders, each ending at a check -->
-  <g transform="translate(690 80)" font-family="'IBM Plex Mono', Consolas, monospace">
-    <text x="0" y="0" font-size="16" fill="#A3AEC8">pipelines/articles/stages/</text>
-    <g transform="translate(0 22)">
-      <rect width="440" height="64" rx="14" fill="#10204A" stroke="#FFFFFF" stroke-opacity=".10"/>
-      <rect width="8" height="64" rx="4" fill="#5FE3F0"/>
-      <text x="28" y="40" font-size="22" fill="#E8ECF5">01_research</text>
-      <text x="300" y="40" font-size="18" fill="#5FE3F0">check: pass</text>
+  <g transform="translate(640 112)" font-family="'IBM Plex Mono', Consolas, monospace">
+    <text x="0" y="0" font-size="14" fill="#A3AEC8">pipelines/articles/stages/</text>
+    <g transform="translate(0 18)">
+      <rect width="360" height="54" rx="12" fill="#10204A" stroke="#FFFFFF" stroke-opacity=".10"/>
+      <rect width="7" height="54" rx="3.5" fill="#5FE3F0"/>
+      <text x="22" y="34" font-size="18" fill="#E8ECF5">01_research</text>
+      <text x="238" y="34" font-size="15" fill="#5FE3F0">check: pass</text>
     </g>
-    <g transform="translate(0 100)">
-      <rect width="440" height="64" rx="14" fill="#10204A" stroke="#FFFFFF" stroke-opacity=".10"/>
-      <rect width="8" height="64" rx="4" fill="#5FE3F0"/>
-      <text x="28" y="40" font-size="22" fill="#E8ECF5">02_draft</text>
-      <text x="300" y="40" font-size="18" fill="#5FE3F0">check: pass</text>
+    <g transform="translate(0 84)">
+      <rect width="360" height="54" rx="12" fill="#10204A" stroke="#FFFFFF" stroke-opacity=".10"/>
+      <rect width="7" height="54" rx="3.5" fill="#5FE3F0"/>
+      <text x="22" y="34" font-size="18" fill="#E8ECF5">02_draft</text>
+      <text x="238" y="34" font-size="15" fill="#5FE3F0">check: pass</text>
     </g>
-    <g transform="translate(0 178)">
-      <rect width="440" height="64" rx="14" fill="#10204A" stroke="#FFFFFF" stroke-opacity=".10"/>
-      <rect width="8" height="64" rx="4" fill="#4069C4"/>
-      <text x="28" y="40" font-size="22" fill="#E8ECF5">03_fact-check</text>
-      <text x="300" y="40" font-size="18" fill="#A3AEC8">check: open</text>
+    <g transform="translate(0 150)">
+      <rect width="360" height="54" rx="12" fill="#10204A" stroke="#FFFFFF" stroke-opacity=".10"/>
+      <rect width="7" height="54" rx="3.5" fill="#5FE3F0"/>
+      <text x="22" y="34" font-size="18" fill="#E8ECF5">03_fact-check</text>
+      <text x="238" y="34" font-size="15" fill="#5FE3F0">check: pass</text>
     </g>
-    <g transform="translate(0 256)">
-      <rect width="440" height="64" rx="14" fill="#10204A" stroke="#FFFFFF" stroke-opacity=".10"/>
-      <rect width="8" height="64" rx="4" fill="#2A4A8C"/>
-      <text x="28" y="40" font-size="22" fill="#A3AEC8">04_preview</text>
+    <g transform="translate(0 216)">
+      <rect width="360" height="54" rx="12" fill="#10204A" stroke="#FFFFFF" stroke-opacity=".10"/>
+      <rect width="7" height="54" rx="3.5" fill="#5FE3F0"/>
+      <text x="22" y="34" font-size="18" fill="#E8ECF5">04_preview</text>
+      <text x="238" y="34" font-size="15" fill="#5FE3F0">check: pass</text>
     </g>
-    <g transform="translate(0 334)">
-      <rect width="440" height="64" rx="14" fill="#10204A" stroke="#FFFFFF" stroke-opacity=".10"/>
-      <rect width="8" height="64" rx="4" fill="#2A4A8C"/>
-      <text x="28" y="40" font-size="22" fill="#A3AEC8">05_publish</text>
+    <g transform="translate(0 282)">
+      <rect width="360" height="54" rx="12" fill="#10204A" stroke="#FFFFFF" stroke-opacity=".10"/>
+      <rect width="7" height="54" rx="3.5" fill="#4069C4"/>
+      <text x="22" y="34" font-size="18" fill="#E8ECF5">05_publish</text>
+      
     </g>
-    <text x="0" y="440" font-size="15" fill="#A3AEC8">one folder, one job, one check</text>
+    <text x="0" y="376" font-size="14" fill="#A3AEC8">one folder, one job, one check</text>
   </g>
 </svg>
