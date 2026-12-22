@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Folders as agent architecture: a pipeline of numbered stage folders, each ending in a check, for Jake Van Clief's ICM tried on Gold Layer">
+  <defs>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#FFFFFF" fill-opacity=".055"/></pattern>
+    <radialGradient id="glow" cx=".82" cy=".18" r=".6"><stop offset="0" stop-color="#5FE3F0" stop-opacity=".22"/><stop offset="1" stop-color="#5FE3F0" stop-opacity="0"/></radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE785"/><stop offset="1" stop-color="#EDB40C"/></linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A8F4FA"/><stop offset="1" stop-color="#5FE3F0"/></linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="#0A1328"/>
+  <rect width="1200" height="630" fill="url(#dots)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <!-- left: title -->
+  <g font-family="Figtree, 'Segoe UI', system-ui, sans-serif">
+    <text x="72" y="140" font-family="'IBM Plex Mono', Consolas, monospace" font-size="20" letter-spacing="4" fill="#5FE3F0">LAB · AI WORKFLOW · ICM</text>
+    <text x="72" y="224" font-size="64" font-weight="800" fill="#E8ECF5" letter-spacing="-1.5">Folders as</text>
+    <text x="72" y="294" font-size="64" font-weight="800" fill="#E8ECF5" letter-spacing="-1.5">agent</text>
+    <text x="72" y="364" font-size="64" font-weight="800" fill="url(#cyan)" letter-spacing="-1.5">architecture</text>
+    <text x="72" y="420" font-size="26" fill="#A3AEC8">Jake Van Clief's ICM, tried on</text>
+    <text x="72" y="454" font-size="26" fill="#A3AEC8">Gold Layer's own pipelines.</text>
+  </g>
+
+  <!-- left bottom: brand -->
+  <g transform="translate(72 520)">
+    <g transform="scale(1.6)">
+      <path d="M3 16.6 12 21.2 21 16.6" fill="none" stroke="#2A4A8C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M3 12.1 12 16.7 21 12.1" fill="none" stroke="#4069C4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M12 3 21 7.6 12 12.2 3 7.6Z" fill="url(#gold)" stroke="url(#gold)" stroke-width="1.2" stroke-linejoin="round"/>
+    </g>
+    <text x="52" y="27" font-family="Figtree, 'Segoe UI', system-ui, sans-serif" font-size="24" font-weight="700" fill="#E8ECF5">Gold Layer</text>
+  </g>
+
+  <!-- right: stage folders, each ending at a check -->
+  <g transform="translate(690 80)" font-family="'IBM Plex Mono', Consolas, monospace">
+    <text x="0" y="0" font-size="16" fill="#A3AEC8">pipelines/articles/stages/</text>
+    <g transform="translate(0 22)">
+      <rect width="440" height="64" rx="14" fill="#10204A" stroke="#FFFFFF" stroke-opacity=".10"/>
+      <rect width="8" height="64" rx="4" fill="#5FE3F0"/>
+      <text x="28" y="40" font-size="22" fill="#E8ECF5">01_research</text>
+      <text x="300" y="40" font-size="18" fill="#5FE3F0">check: pass</text>
+    </g>
+    <g transform="translate(0 100)">
+      <rect width="440" height="64" rx="14" fill="#10204A" stroke="#FFFFFF" stroke-opacity=".10"/>
+      <rect width="8" height="64" rx="4" fill="#5FE3F0"/>
+      <text x="28" y="40" font-size="22" fill="#E8ECF5">02_draft</text>
+      <text x="300" y="40" font-size="18" fill="#5FE3F0">check: pass</text>
+    </g>
+    <g transform="translate(0 178)">
+      <rect width="440" height="64" rx="14" fill="#10204A" stroke="#FFFFFF" stroke-opacity=".10"/>
+      <rect width="8" height="64" rx="4" fill="#4069C4"/>
+      <text x="28" y="40" font-size="22" fill="#E8ECF5">03_fact-check</text>
+      <text x="300" y="40" font-size="18" fill="#A3AEC8">check: open</text>
+    </g>
+    <g transform="translate(0 256)">
+      <rect width="440" height="64" rx="14" fill="#10204A" stroke="#FFFFFF" stroke-opacity=".10"/>
+      <rect width="8" height="64" rx="4" fill="#2A4A8C"/>
+      <text x="28" y="40" font-size="22" fill="#A3AEC8">04_preview</text>
+    </g>
+    <g transform="translate(0 334)">
+      <rect width="440" height="64" rx="14" fill="#10204A" stroke="#FFFFFF" stroke-opacity=".10"/>
+      <rect width="8" height="64" rx="4" fill="#2A4A8C"/>
+      <text x="28" y="40" font-size="22" fill="#A3AEC8">05_publish</text>
+    </g>
+    <text x="0" y="440" font-size="15" fill="#A3AEC8">one folder, one job, one check</text>
+  </g>
+</svg>

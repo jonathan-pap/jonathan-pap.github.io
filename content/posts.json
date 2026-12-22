@@ -1,6 +1,35 @@
 {
   "posts": [
     {
+      "slug": "icm-folders-as-agent-architecture",
+      "title": "Folders as agent architecture: trying Jake Van Clief's ICM on Gold Layer",
+      "date": "2026-12-22",
+      "category": "Lab",
+      "tags": [
+        "Lab",
+        "AI",
+        "Claude",
+        "Workflow",
+        "ICM",
+        "Agents"
+      ],
+      "excerpt": "Jake Van Clief's Interpretable Context Methodology says a folder structure can do the job of an agent framework for step-by-step work a person checks. I asked Claude to rebuild the Gold Layer workspace that way, then let three fresh agents run it from the files alone. What they caught, and where the idea stops.",
+      "readTime": 7,
+      "author": {
+        "name": "Jonathan Pap"
+      },
+      "image": "./assets/img/posts/icm-folders-as-agent-architecture.svg",
+      "source": "drafts",
+      "drafted_with_ai": true,
+      "lane": "lab",
+      "kind": "Workflow",
+      "status": "Works",
+      "question": "Can a folder structure, not an agent framework, run Gold Layer's content work?",
+      "tools": "Claude Code, the icm-architect skill, small Python scripts",
+      "time": "1 day, 3 example runs",
+      "lesson": "The folders didn't make the AI smarter; they made its mistakes visible. Every useful fix came from a check that wrote its result to a file someone could read."
+    },
+    {
       "slug": "will-fabric-apps-replace-power-bi-reports",
       "title": "Will Fabric apps replace Power BI reports? What the experts say (December 2026)",
       "date": "2026-12-21",

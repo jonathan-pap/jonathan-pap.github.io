@@ -4,11 +4,20 @@
   <subtitle>Notes on DAX, Power BI, Fabric and AI: standards, patterns, and the reasoning behind them.</subtitle>
   <link href="https://goldlayerdata.com/feed.xml" rel="self" />
   <link href="https://goldlayerdata.com/" />
-  <updated>2026-12-21T00:00:00Z</updated>
+  <updated>2026-12-22T00:00:00Z</updated>
   <id>https://goldlayerdata.com/</id>
   <author>
     <name>Jonathan Papworth</name>
   </author>
+
+  <entry>
+    <title>Lab: Folders as agent architecture: trying Jake Van Clief's ICM on Gold Layer</title>
+    <link href="https://goldlayerdata.com/post.html?slug=icm-folders-as-agent-architecture" />
+    <id>https://goldlayerdata.com/post.html?slug=icm-folders-as-agent-architecture</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Jake Van Clief's Interpretable Context Methodology says a folder structure can do the job of an agent framework for step-by-step work a person checks. I asked Claude to rebuild the Gold Layer workspace that way, then let three fresh agents run it from the files alone. What they caught, and where the idea stops.</summary>
+    <category term="Lab" />
+  </entry>
 
   <entry>
     <title>Will Fabric apps replace Power BI reports? What the experts say (December 2026)</title>
