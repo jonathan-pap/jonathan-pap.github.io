@@ -1,6 +1,28 @@
 {
   "posts": [
     {
+      "slug": "semantic-views-define-once-combine",
+      "title": "Fabric semantic views: define a measure once, next to the data (December 2026)",
+      "date": "2026-12-22",
+      "category": "Fabric",
+      "tags": [
+        "Fabric",
+        "Power BI",
+        "Semantic model",
+        "Direct Lake",
+        "Fabric IQ",
+        "DAX"
+      ],
+      "excerpt": "Semantic views let you write tables, relationships and DAX measures as YAML in a lakehouse, and Fabric builds a read-only Direct Lake model from them. What they can be built from, what the preview doesn't do yet, and why combining views is the part to watch.",
+      "readTime": 15,
+      "author": {
+        "name": "Jonathan Pap"
+      },
+      "image": "./assets/img/posts/semantic-views-define-once-combine.svg",
+      "source": "drafts",
+      "drafted_with_ai": true
+    },
+    {
       "slug": "icm-folders-as-agent-architecture",
       "title": "Folders as agent architecture: trying Jake Van Clief's ICM on Gold Layer",
       "date": "2026-12-22",

@@ -11,6 +11,15 @@
   </author>
 
   <entry>
+    <title>Fabric semantic views: define a measure once, next to the data (December 2026)</title>
+    <link href="https://goldlayerdata.com/post.html?slug=semantic-views-define-once-combine" />
+    <id>https://goldlayerdata.com/post.html?slug=semantic-views-define-once-combine</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Semantic views let you write tables, relationships and DAX measures as YAML in a lakehouse, and Fabric builds a read-only Direct Lake model from them. What they can be built from, what the preview doesn't do yet, and why combining views is the part to watch.</summary>
+    <category term="Fabric" />
+  </entry>
+
+  <entry>
     <title>Lab: Folders as agent architecture: trying Jake Van Clief's ICM on Gold Layer</title>
     <link href="https://goldlayerdata.com/post.html?slug=icm-folders-as-agent-architecture" />
     <id>https://goldlayerdata.com/post.html?slug=icm-folders-as-agent-architecture</id>
